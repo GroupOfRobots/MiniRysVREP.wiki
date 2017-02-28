@@ -15,7 +15,7 @@ Oprogramowanie składa się z dwóch warstw - warstwa najniższa zaimplementowan
 ### Najniższa warstwa oprogramowania w Lua
 Robot może przyjąć jeden z czterech trybów:
 
-1. Tryb balansowania - tryb uruchamiany na początku symulacji - robot utrzymuje pozycję pionową, poprzez zadawanie silnikom odpowiedniej prędkości. Prędkość wyliczana jest za pomocą regulatora kaskadowego opierającego 
+1. Tryb balansowania - tryb uruchamiany na początku symulacji - robot utrzymuje pozycję pionową, poprzez zadawanie silnikom odpowiedniej prędkości. Prędkość wyliczana jest za pomocą regulatora kaskadowego opierającego się na regulatorach proporcjonalno-całkująco-różniczkujących: jednego utrzymującego
 2. tryb poruszania się z jednym punktem podparcia
 3. tryb kładzenia się
 4. tryb wstawania
